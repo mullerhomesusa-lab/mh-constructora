@@ -65,7 +65,7 @@ ul{padding-left:19px;margin:0}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .contact a{display:block;text-decoration:none;color:white;background:#14171A;border:1px solid #343940;padding:23px;border-radius:4px;font-size:clamp(1rem,2vw,1.15rem);font-weight:800;overflow-wrap:anywhere}
 .contact a:hover{border-color:#7C282D;background:#171A1D}
-.contact small{display:block;color:#9AA1A8;font-weight:700;margin-bottom:7px;letter-spacing:.08em}
+.project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.project-card{overflow:hidden;border:1px solid #30363D;border-radius:12px;background:#14171A}.project-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.project-card figcaption{padding:14px 16px;color:#E3E6E9;font-weight:700}.project-card figcaption span{display:block;margin-top:5px;color:#9AA1A8;font-size:.85rem;font-weight:400}.contact small{display:block;color:#9AA1A8;font-weight:700;margin-bottom:7px;letter-spacing:.08em}
 footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
 :focus-visible{outline:3px solid #F05A5F;outline-offset:3px}
 @media (hover:hover){.card{transition:transform .18s ease,border-color .18s ease}.card:hover{transform:translateY(-3px);border-color:#464C53;border-top-color:var(--red)}}
@@ -86,6 +86,7 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
  .logo{width:min(430px,90vw)}
  .why,.contact{grid-template-columns:1fr}
  .grid{grid-template-columns:1fr}
+ .project-gallery{grid-template-columns:1fr}
  .values{grid-template-columns:1fr 1fr}
  section{padding:62px 0}
 }
@@ -112,12 +113,12 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
   <div class="wrap nav-inner">
     <a class="brand" href="#inicio" aria-label="MH Constructora, inicio"><strong>MH</strong> CONSTRUCTORA</a>
     <div class="nav-links">
-      <a href="#servicios">Servicios</a><a href="#ventajas">Ventajas</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a>
+      <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#ventajas">Ventajas</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a>
     </div>
     <a class="nav-cta" href="#contacto">Contacto</a>
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
     <div class="mobile-menu" id="mobile-menu">
-      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#ventajas">Ventajas MH</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a><a href="#contacto">Contacto</a>
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos / Galería</a><a href="#ventajas">Ventajas MH</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a><a href="#contacto">Contacto</a>
     </div>
   </div>
 </nav>
@@ -141,6 +142,7 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
 <div class="card"><h3>Planeación</h3><ul><li>Presupuestos</li><li>Catálogos de conceptos</li><li>Ingenierías y coordinación</li><li>Value engineering</li></ul></div>
 <div class="card"><h3>Inversionistas</h3><ul><li>Análisis de factibilidad</li><li>Construcción para venta o renta</li><li>Proyectos residenciales y mixtos</li><li>Ejecución integral</li></ul></div>
 </div></div></section>
+<section id="proyectos"><div class="wrap"><div class="section-head"><h2 class="title">Nuestros <span>proyectos</span></h2><p class="sub">Galería de proyectos residenciales de MH Constructora.</p></div><div class="project-gallery"><figure class="project-card"><img src="assets/fachadas/mh-fachada-01.webp" alt="Fachada de proyecto residencial MH 1" loading="lazy" decoding="async"><figcaption>Proyecto residencial <span>Fachada 01</span></figcaption></figure><figure class="project-card"><img src="assets/fachadas/mh-fachada-02.webp" alt="Fachada de proyecto residencial MH 2" loading="lazy" decoding="async"><figcaption>Proyecto residencial <span>Fachada 02</span></figcaption></figure><figure class="project-card"><img src="assets/fachadas/mh-fachada-03.webp" alt="Fachada de proyecto residencial MH 3" loading="lazy" decoding="async"><figcaption>Proyecto residencial <span>Fachada 03</span></figcaption></figure></div></div></section>
 <section class="band" id="ventajas"><div class="wrap"><div class="section-head"><h2 class="title">Ventajas <span>MH</span></h2></div><div class="values">
 <div class="value"><b>Transparencia</b><span>Presupuestos claros, control de cambios y comunicación continua.</span></div>
 <div class="value"><b>Control financiero</b><span>Seguimiento de costo ejecutado, comprometido y proyección al cierre.</span></div>
