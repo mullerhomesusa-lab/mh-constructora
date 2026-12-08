@@ -1,47 +1,139 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MH Constructora</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MH Constructora | Construcción en Querétaro</title>
+<meta name="description" content="MH Constructora: planeación, administración y ejecución de proyectos residenciales, comerciales, industriales e inmobiliarios en Querétaro, México.">
 <meta name="theme-color" content="#0B0D0F">
+<meta property="og:title" content="MH Constructora">
+<meta property="og:description" content="Construimos patrimonio con planeación, control, calidad y transparencia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mh-constructora.vercel.app/">
+<link rel="canonical" href="https://mh-constructora.vercel.app/">
 <style>
-:root{--bg:#0B0D0F;--bg2:#14171A;--graphite:#1C2024;--red:#B31217;--red2:#7A0E12;--steel:#B8BDC4;--silver:#E3E6E9;--white:#F5F6F7;--muted:#A9AFB6;}
-*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#090A0B,#111315 35%,#090A0B);color:var(--white);}
-.wrap{max-width:1100px;margin:auto;padding:0 22px}
-.hero{min-height:92vh;display:grid;place-items:center;position:relative;overflow:hidden;border-bottom:1px solid #2a2e33;background:radial-gradient(circle at 70% 25%,rgba(179,18,23,.18),transparent 28%),linear-gradient(180deg,#0B0D0F 0%,#111315 100%);}
-.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 0 45%,rgba(255,255,255,.03) 46%,transparent 47% 100%);pointer-events:none}
-.hero-inner{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;width:100%;padding:70px 0}
-.logo{width:min(430px,85vw);filter:drop-shadow(0 20px 45px rgba(0,0,0,.6));border-radius:22px}
-.kicker{color:var(--steel);letter-spacing:.22em;font-weight:700;font-size:.78rem}
-h1{font-size:clamp(2.8rem,7vw,6rem);line-height:.92;margin:.35em 0 .2em;text-transform:uppercase;letter-spacing:-.03em}
+:root{--bg:#0B0D0F;--bg2:#14171A;--graphite:#1C2024;--red:#C3171D;--red2:#7A0E12;--steel:#B8BDC4;--silver:#E3E6E9;--white:#F5F6F7;--muted:#A9AFB6;--line:#2B3036;--max:1120px;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;overflow-x:hidden;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#08090A,#111315 35%,#090A0B);color:var(--white);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+.site-nav{position:sticky;top:0;z-index:20;background:rgba(8,9,10,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{text-decoration:none;font-weight:900;letter-spacing:.08em;white-space:nowrap}
+.brand strong{color:var(--red)}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:.88rem;font-weight:700;color:#D8DBDE}
+.nav-links a{text-decoration:none;opacity:.85}
+.nav-links a:hover,.nav-links a:focus-visible{opacity:1;color:white}
+.menu-toggle{display:none;width:44px;height:42px;padding:8px;border:1px solid #6D2226;border-radius:7px;background:#14171A;color:#fff;cursor:pointer}
+.menu-toggle span{display:block;height:2px;margin:5px 0;background:#E3E6E9;border-radius:2px}
+.mobile-menu{display:none}
+.nav-cta{padding:10px 14px;border:1px solid #6D2226;border-radius:7px;background:linear-gradient(180deg,#B7151B,#7B0D11);text-decoration:none;font-weight:800}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(circle at 50% 18%,rgba(195,23,29,.17),transparent 34%),linear-gradient(180deg,#0B0D0F,#111315)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 0 45%,rgba(255,255,255,.025) 46%,transparent 47%);pointer-events:none}
+.hero-inner{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:54px 0 70px}
+.logo-frame{display:flex;justify-content:center;width:100%;margin:0 auto 34px}
+.logo{display:block;width:min(500px,86vw);height:auto;margin-inline:auto;border-radius:24px;filter:drop-shadow(0 24px 52px rgba(0,0,0,.62))}
+.hero-copy{max-width:880px;margin-inline:auto}
+.kicker{color:#C2C7CD;letter-spacing:.22em;font-weight:800;font-size:clamp(.72rem,1.8vw,.82rem)}
+h1{font-size:clamp(3rem,8vw,6.4rem);line-height:.9;margin:.28em 0 .22em;text-transform:uppercase;letter-spacing:-.04em}
 h1 span{color:var(--red)}
-.lead{font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.55;color:#D7DADE;max-width:700px}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:15px 22px;border-radius:6px;text-decoration:none;font-weight:800;letter-spacing:.03em}
-.btn-primary{background:linear-gradient(180deg,#C51B21,#8B0E13);color:white;border:1px solid #D84549;box-shadow:0 8px 24px rgba(179,18,23,.25)}
+.lead{font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.62;color:#D7DADE;max-width:790px;margin:0 auto}
+.cta{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 22px;border-radius:7px;text-decoration:none;font-weight:900;letter-spacing:.02em;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(180deg,#D21C23,#8B0E13);color:#fff;border:1px solid #DE454A;box-shadow:0 10px 28px rgba(179,18,23,.25)}
 .btn-secondary{background:#171A1D;color:var(--silver);border:1px solid #4A4F56}
-section{padding:76px 0;border-bottom:1px solid #24282d}
-.title{font-size:clamp(2rem,4vw,3.3rem);margin:0 0 10px;text-transform:uppercase;letter-spacing:.02em} .title span{color:var(--red)}
-.sub{color:var(--muted);max-width:780px;line-height:1.65;margin-bottom:34px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:linear-gradient(180deg,#171A1D,#111315);border:1px solid #30343A;border-top:3px solid var(--red);padding:24px;box-shadow:0 15px 35px rgba(0,0,0,.18)}
-.card h3{margin:0 0 10px;color:var(--silver);text-transform:uppercase} .card p,.card li{color:#C8CCD1;line-height:1.6} ul{padding-left:18px;margin:0}
+section{padding:78px 0;border-bottom:1px solid #24282D;scroll-margin-top:82px}
+.section-head{max-width:820px;margin-bottom:34px}
+.title{font-size:clamp(2rem,4vw,3.35rem);line-height:1.02;margin:0 0 12px;text-transform:uppercase;letter-spacing:.01em}
+.title span{color:var(--red)}
+.sub{color:var(--muted);max-width:800px;line-height:1.7;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#171A1D,#111315);border:1px solid #30343A;border-top:3px solid var(--red);padding:25px;border-radius:3px;box-shadow:0 15px 35px rgba(0,0,0,.18);min-width:0}
+.card h3{margin:0 0 12px;color:var(--silver);text-transform:uppercase;letter-spacing:.025em}
+.card p,.card li{color:#C8CCD1;line-height:1.65}
+ul{padding-left:19px;margin:0}
 .band{background:linear-gradient(90deg,#0B0D0F,#15181B 50%,#0B0D0F)}
-.values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px} .value{padding:22px;border-left:3px solid var(--red);background:#111315}
-.value b{display:block;color:var(--silver);font-size:1.1rem;margin-bottom:6px} .value span{color:#B9BEC5;line-height:1.5}
-.why{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center} .statement{font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.25;font-weight:800} .statement em{font-style:normal;color:var(--red)}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px} .contact a{display:block;text-decoration:none;color:white;background:#14171A;border:1px solid #343940;padding:22px;font-size:1.15rem;font-weight:700} .contact small{display:block;color:#8f969e;font-weight:600;margin-bottom:6px;letter-spacing:.08em}
-footer{padding:28px 0 40px;color:#818891;text-align:center;font-size:.9rem}
-@media(max-width:800px){.hero-inner,.why,.contact{grid-template-columns:1fr} .grid{grid-template-columns:1fr} .values{grid-template-columns:1fr 1fr} .hero{min-height:auto} .hero-inner{padding:42px 0 55px} .logo{margin:auto}}
-@media(max-width:480px){.values{grid-template-columns:1fr}}
+.values{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.value{padding:23px;border-left:3px solid var(--red);background:#111315;min-width:0}
+.value b{display:block;color:var(--silver);font-size:1.08rem;margin-bottom:7px}
+.value span{color:#B9BEC5;line-height:1.55}
+.why{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+.statement{font-size:clamp(1.5rem,3vw,2.45rem);line-height:1.28;font-weight:900;margin:.3em 0 .7em}
+.statement em{font-style:normal;color:var(--red)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact a{display:block;text-decoration:none;color:white;background:#14171A;border:1px solid #343940;padding:23px;border-radius:4px;font-size:clamp(1rem,2vw,1.15rem);font-weight:800;overflow-wrap:anywhere}
+.contact a:hover{border-color:#7C282D;background:#171A1D}
+.contact small{display:block;color:#9AA1A8;font-weight:700;margin-bottom:7px;letter-spacing:.08em}
+footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
+:focus-visible{outline:3px solid #F05A5F;outline-offset:3px}
+@media (hover:hover){.card{transition:transform .18s ease,border-color .18s ease}.card:hover{transform:translateY(-3px);border-color:#464C53;border-top-color:var(--red)}}
+@media(max-width:800px){
+ .menu-toggle{display:block;margin-left:auto}
+ .nav-inner{flex-wrap:wrap}
+ .nav-links{display:none}
+ .mobile-menu{display:none;flex:0 0 100%;padding:0 0 14px}
+ .mobile-menu.open{display:grid;gap:0}
+ .mobile-menu a{display:block;padding:13px 10px;color:#E3E6E9;text-decoration:none;border-top:1px solid #30343A;font-weight:700}
+ .mobile-menu a:hover{color:#fff;background:#1A1D20}
+ .nav-cta{margin-left:0}
+ .wrap{width:min(var(--max),calc(100% - 34px))}
+ .nav-links{display:none}
+ .nav-inner{min-height:64px}
+ .hero-inner{padding:34px 0 54px}
+ .logo-frame{margin-bottom:28px}
+ .logo{width:min(430px,90vw)}
+ .why,.contact{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .values{grid-template-columns:1fr 1fr}
+ section{padding:62px 0}
+}
+@media(max-width:480px){
+ .wrap{width:min(var(--max),calc(100% - 28px))}
+ .brand{font-size:.9rem}
+ .nav-cta{font-size:.82rem;padding:9px 11px}
+ .hero-inner{padding-top:28px}
+ .logo{width:min(360px,92vw);border-radius:18px}
+ .kicker{letter-spacing:.16em}
+ h1{font-size:clamp(2.55rem,14vw,4rem)}
+ .lead{font-size:1.02rem}
+ .cta{width:100%;gap:10px}
+ .btn{flex:1 1 100%;width:100%}
+ .values{grid-template-columns:1fr}
+ .card,.value{padding:21px}
+ .contact a{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap hero-inner">
-<div><img class="logo" src="mh-logo.webp" alt="MH Constructora"></div>
-<div><div class="kicker">CONSTRUCCIÓN · QUERÉTARO · MÉXICO</div><h1>Construimos <span>patrimonio.</span></h1><p class="lead">Planeamos, administramos y construimos proyectos con control, transparencia y calidad. En MH cada obra se gestiona como una inversión que debe protegerse desde el primer trazo hasta la entrega final.</p><div class="cta"><a class="btn btn-primary" href="tel:+524423651519">Llamar ahora</a><a class="btn btn-secondary" href="mailto:estoesmh@gmail.com">Solicitar información</a></div></div>
-</div></header>
-<section><div class="wrap"><h2 class="title">Nuestros <span>servicios</span></h2><p class="sub">Soluciones integrales para vivienda, comercio, industria e inversión inmobiliaria, con dirección técnica y administrativa de principio a fin.</p><div class="grid">
+<nav class="site-nav" aria-label="Navegación principal">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#inicio" aria-label="MH Constructora, inicio"><strong>MH</strong> CONSTRUCTORA</a>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a><a href="#ventajas">Ventajas</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a>
+    </div>
+    <a class="nav-cta" href="#contacto">Contacto</a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#ventajas">Ventajas MH</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a><a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+<header class="hero" id="inicio">
+  <div class="wrap hero-inner">
+    <div class="logo-frame"><img class="logo" src="mh-logo.webp" width="1536" height="1536" alt="Logotipo de MH Constructora con león" fetchpriority="high" decoding="async"></div>
+    <div class="hero-copy">
+      <div class="kicker">CONSTRUCCIÓN · QUERÉTARO · MÉXICO</div>
+      <h1>Construimos <span>patrimonio.</span></h1>
+      <p class="lead">Planeamos, administramos y construimos proyectos con control, transparencia y calidad. En MH cada obra se gestiona como una inversión que debe protegerse desde el primer trazo hasta la entrega final.</p>
+      <div class="cta"><a class="btn btn-primary" href="tel:+524423651519">Llamar ahora</a><a class="btn btn-secondary" href="mailto:estoesmh@gmail.com">Solicitar información</a></div>
+    </div>
+  </div>
+</header>
+<main>
+<section id="servicios"><div class="wrap"><div class="section-head"><h2 class="title">Nuestros <span>servicios</span></h2><p class="sub">Soluciones integrales para vivienda, comercio, industria e inversión inmobiliaria, con dirección técnica y administrativa de principio a fin.</p></div><div class="grid">
 <div class="card"><h3>Residencial</h3><ul><li>Casas personalizadas</li><li>Residencias premium y de lujo</li><li>Remodelaciones integrales</li><li>Ampliaciones</li></ul></div>
 <div class="card"><h3>Comercial</h3><ul><li>Locales y restaurantes</li><li>Oficinas y corporativos</li><li>Consultorios y showrooms</li><li>Plazas de pequeña y mediana escala</li></ul></div>
 <div class="card"><h3>Industrial</h3><ul><li>Naves y bodegas</li><li>Centros logísticos</li><li>Adecuaciones</li><li>Ampliaciones y espacios operativos</li></ul></div>
@@ -49,24 +141,39 @@ footer{padding:28px 0 40px;color:#818891;text-align:center;font-size:.9rem}
 <div class="card"><h3>Planeación</h3><ul><li>Presupuestos</li><li>Catálogos de conceptos</li><li>Ingenierías y coordinación</li><li>Value engineering</li></ul></div>
 <div class="card"><h3>Inversionistas</h3><ul><li>Análisis de factibilidad</li><li>Construcción para venta o renta</li><li>Proyectos residenciales y mixtos</li><li>Ejecución integral</li></ul></div>
 </div></div></section>
-<section class="band"><div class="wrap"><h2 class="title">Ventajas <span>MH</span></h2><div class="values">
+<section class="band" id="ventajas"><div class="wrap"><div class="section-head"><h2 class="title">Ventajas <span>MH</span></h2></div><div class="values">
 <div class="value"><b>Transparencia</b><span>Presupuestos claros, control de cambios y comunicación continua.</span></div>
 <div class="value"><b>Control financiero</b><span>Seguimiento de costo ejecutado, comprometido y proyección al cierre.</span></div>
 <div class="value"><b>Calidad verificable</b><span>Controles durante cada etapa crítica de la construcción.</span></div>
 <div class="value"><b>Cumplimiento</b><span>Gestión enfocada en costo, tiempo, calidad y seguridad.</span></div>
 </div></div></section>
-<section><div class="wrap"><h2 class="title">Nuestras <span>fortalezas</span></h2><div class="grid">
+<section id="fortalezas"><div class="wrap"><div class="section-head"><h2 class="title">Nuestras <span>fortalezas</span></h2></div><div class="grid">
 <div class="card"><h3>Experiencia</h3><p>Dirección de proyectos con visión técnica, operativa y financiera.</p></div>
 <div class="card"><h3>Red de especialistas</h3><p>Proveedores y contratistas seleccionados por calidad, costo y cumplimiento.</p></div>
 <div class="card"><h3>Procesos</h3><p>Planeación, seguimiento, documentación y control estandarizado.</p></div>
 </div></div></section>
-<section class="band"><div class="wrap"><h2 class="title">Nuestros <span>valores</span></h2><div class="values">
+<section class="band" id="valores"><div class="wrap"><div class="section-head"><h2 class="title">Nuestros <span>valores</span></h2></div><div class="values">
 <div class="value"><b>Integridad</b><span>Hacemos lo correcto incluso cuando nadie está mirando.</span></div>
 <div class="value"><b>Compromiso</b><span>Cumplimos lo que prometemos y documentamos lo que acordamos.</span></div>
 <div class="value"><b>Responsabilidad</b><span>Tratamos cada inversión como si fuera propia.</span></div>
 <div class="value"><b>Pasión</b><span>La exigencia por hacer las cosas bien se refleja en cada detalle.</span></div>
 </div></div></section>
 <section><div class="wrap why"><div><h2 class="title">¿Por qué <span>construir con nosotros?</span></h2><p class="statement">Porque no solo levantamos estructuras: <em>protegemos tu inversión, reducimos incertidumbre y construimos confianza.</em></p><p class="sub">MH combina planeación, control financiero, supervisión de obra, calidad y comunicación para que el cliente tenga claridad sobre qué se está construyendo, cuánto cuesta y cómo avanza.</p></div><div class="card"><h3>MH Constructora</h3><p><strong>Construimos el presente. Creamos tu futuro.</strong></p><p>Querétaro, México</p></div></div></section>
-<section class="band"><div class="wrap"><h2 class="title">Hablemos de tu <span>proyecto</span></h2><div class="contact"><a href="tel:+524423651519"><small>TELÉFONO</small>+52 442 365 1519</a><a href="mailto:estoesmh@gmail.com"><small>CORREO</small>estoesmh@gmail.com</a></div></div></section>
+<section class="band" id="contacto"><div class="wrap"><div class="section-head"><h2 class="title">Hablemos de tu <span>proyecto</span></h2><p class="sub">Cuéntanos qué quieres construir. Podemos comenzar por una conversación para conocer el alcance, ubicación y necesidades de tu proyecto.</p></div><div class="contact"><a href="tel:+524423651519"><small>TELÉFONO</small>+52 442 365 1519</a><a href="mailto:estoesmh@gmail.com"><small>CORREO</small>estoesmh@gmail.com</a></div></div></section>
+</main>
+<script>
+(function(){
+ const button=document.querySelector('.menu-toggle');
+ const menu=document.querySelector('#mobile-menu');
+ if(!button||!menu)return;
+ button.addEventListener('click',function(){
+   const open=menu.classList.toggle('open');
+   button.setAttribute('aria-expanded',String(open));
+   button.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+ });
+ menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',function(){menu.classList.remove('open');button.setAttribute('aria-expanded','false');button.setAttribute('aria-label','Abrir menú');});});
+})();
+</script>
 <footer><div class="wrap">MH Constructora · Querétaro, México</div></footer>
-</body></html>
+</body>
+</html>

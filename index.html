@@ -25,6 +25,9 @@ a{color:inherit}
 .nav-links{display:flex;align-items:center;gap:22px;font-size:.88rem;font-weight:700;color:#D8DBDE}
 .nav-links a{text-decoration:none;opacity:.85}
 .nav-links a:hover,.nav-links a:focus-visible{opacity:1;color:white}
+.menu-toggle{display:none;width:44px;height:42px;padding:8px;border:1px solid #6D2226;border-radius:7px;background:#14171A;color:#fff;cursor:pointer}
+.menu-toggle span{display:block;height:2px;margin:5px 0;background:#E3E6E9;border-radius:2px}
+.mobile-menu{display:none}
 .nav-cta{padding:10px 14px;border:1px solid #6D2226;border-radius:7px;background:linear-gradient(180deg,#B7151B,#7B0D11);text-decoration:none;font-weight:800}
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(circle at 50% 18%,rgba(195,23,29,.17),transparent 34%),linear-gradient(180deg,#0B0D0F,#111315)}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 0 45%,rgba(255,255,255,.025) 46%,transparent 47%);pointer-events:none}
@@ -67,6 +70,14 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
 :focus-visible{outline:3px solid #F05A5F;outline-offset:3px}
 @media (hover:hover){.card{transition:transform .18s ease,border-color .18s ease}.card:hover{transform:translateY(-3px);border-color:#464C53;border-top-color:var(--red)}}
 @media(max-width:800px){
+ .menu-toggle{display:block;margin-left:auto}
+ .nav-inner{flex-wrap:wrap}
+ .nav-links{display:none}
+ .mobile-menu{display:none;flex:0 0 100%;padding:0 0 14px}
+ .mobile-menu.open{display:grid;gap:0}
+ .mobile-menu a{display:block;padding:13px 10px;color:#E3E6E9;text-decoration:none;border-top:1px solid #30343A;font-weight:700}
+ .mobile-menu a:hover{color:#fff;background:#1A1D20}
+ .nav-cta{margin-left:0}
  .wrap{width:min(var(--max),calc(100% - 34px))}
  .nav-links{display:none}
  .nav-inner{min-height:64px}
@@ -104,6 +115,10 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
       <a href="#servicios">Servicios</a><a href="#ventajas">Ventajas</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a>
     </div>
     <a class="nav-cta" href="#contacto">Contacto</a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#ventajas">Ventajas MH</a><a href="#fortalezas">Fortalezas</a><a href="#valores">Valores</a><a href="#contacto">Contacto</a>
+    </div>
   </div>
 </nav>
 <header class="hero" id="inicio">
@@ -146,6 +161,19 @@ footer{padding:30px 0 42px;color:#8B929A;text-align:center;font-size:.9rem}
 <section><div class="wrap why"><div><h2 class="title">¿Por qué <span>construir con nosotros?</span></h2><p class="statement">Porque no solo levantamos estructuras: <em>protegemos tu inversión, reducimos incertidumbre y construimos confianza.</em></p><p class="sub">MH combina planeación, control financiero, supervisión de obra, calidad y comunicación para que el cliente tenga claridad sobre qué se está construyendo, cuánto cuesta y cómo avanza.</p></div><div class="card"><h3>MH Constructora</h3><p><strong>Construimos el presente. Creamos tu futuro.</strong></p><p>Querétaro, México</p></div></div></section>
 <section class="band" id="contacto"><div class="wrap"><div class="section-head"><h2 class="title">Hablemos de tu <span>proyecto</span></h2><p class="sub">Cuéntanos qué quieres construir. Podemos comenzar por una conversación para conocer el alcance, ubicación y necesidades de tu proyecto.</p></div><div class="contact"><a href="tel:+524423651519"><small>TELÉFONO</small>+52 442 365 1519</a><a href="mailto:estoesmh@gmail.com"><small>CORREO</small>estoesmh@gmail.com</a></div></div></section>
 </main>
+<script>
+(function(){
+ const button=document.querySelector('.menu-toggle');
+ const menu=document.querySelector('#mobile-menu');
+ if(!button||!menu)return;
+ button.addEventListener('click',function(){
+   const open=menu.classList.toggle('open');
+   button.setAttribute('aria-expanded',String(open));
+   button.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+ });
+ menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',function(){menu.classList.remove('open');button.setAttribute('aria-expanded','false');button.setAttribute('aria-label','Abrir menú');});});
+})();
+</script>
 <footer><div class="wrap">MH Constructora · Querétaro, México</div></footer>
 </body>
 </html>
